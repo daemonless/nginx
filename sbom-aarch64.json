@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T10:31:51Z",
+  "generated": "2026-11-28T22:06:23Z",
   "image": "nginx",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.30.7,3",
       "arch": "aarch64",
-      "generated": "2026-11-27T10:30:12Z",
+      "generated": "2026-11-28T22:04:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -313,9 +313,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "1.30.6_18,3",
+      "app_version": "1.30.7_1,3",
       "arch": "aarch64",
-      "generated": "2026-11-27T10:30:16Z",
+      "generated": "2026-11-28T22:04:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -576,7 +576,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.6_18,3"
+            "version": "1.30.7_1,3"
           },
           {
             "licenses": [
@@ -597,7 +597,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           }
         ],
         "go": [],
