@@ -18,13 +18,8 @@ Nginx web server on base-exec: serves a site, or fronts another container in a s
 | **Source** | [https://github.com/nginx/nginx](https://github.com/nginx/nginx) |
 | **Website** | [https://nginx.org/](https://nginx.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -109,6 +104,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Nginx** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install nginx
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -153,6 +156,12 @@ Open `http://<server>:80` from another machine (the server's own browser can't u
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `80` | TCP | HTTP |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
