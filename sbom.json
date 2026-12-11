@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:03:58Z",
+  "generated": "2026-12-11T00:13:57Z",
   "image": "nginx",
   "tags": {
     "pkg-amd64": {
@@ -327,9 +327,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "1.30.8_4,3",
+      "app_version": "1.30.8_5,3",
       "arch": "amd64",
-      "generated": "2026-12-01T10:16:25Z",
+      "generated": "2026-12-11T00:13:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -394,7 +394,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -513,7 +513,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -534,7 +534,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -590,21 +590,21 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.8_4,3"
+            "version": "1.30.8_5,3"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
