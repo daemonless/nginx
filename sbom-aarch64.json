@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T01:05:41Z",
+  "generated": "2026-12-14T04:05:21Z",
   "image": "nginx",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.30.8_1,3",
       "arch": "aarch64",
-      "generated": "2026-12-11T01:03:36Z",
+      "generated": "2026-12-14T04:03:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -329,7 +329,7 @@
     "pkg-latest-aarch64": {
       "app_version": "1.30.8_5,3",
       "arch": "aarch64",
-      "generated": "2026-12-11T01:03:40Z",
+      "generated": "2026-12-14T04:03:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
