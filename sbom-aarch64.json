@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T18:53:01Z",
+  "generated": "2026-12-17T23:51:39Z",
   "image": "nginx",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.30.8_1,3",
       "arch": "aarch64",
-      "generated": "2026-12-15T18:50:36Z",
+      "generated": "2026-12-17T23:49:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -329,7 +329,7 @@
     "pkg-latest-aarch64": {
       "app_version": "1.30.8_5,3",
       "arch": "aarch64",
-      "generated": "2026-12-15T18:50:42Z",
+      "generated": "2026-12-17T23:49:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
