@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T11:22:22Z",
+  "generated": "2026-12-25T11:34:52Z",
   "image": "nginx",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "1.30.8_1,3",
+      "app_version": "1.30.9_1,3",
       "arch": "aarch64",
-      "generated": "2026-12-19T11:20:38Z",
+      "generated": "2026-12-25T11:33:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.8_1,3"
+            "version": "1.30.9_1,3"
           },
           {
             "licenses": [
@@ -327,9 +327,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "1.30.9_1,3",
+      "app_version": "1.30.9_2,3",
       "arch": "aarch64",
-      "generated": "2026-12-19T11:20:42Z",
+      "generated": "2026-12-25T11:33:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -597,7 +597,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_1,3"
+            "version": "1.30.9_2,3"
           },
           {
             "licenses": [
@@ -611,7 +611,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
