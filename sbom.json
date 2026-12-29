@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T09:42:33Z",
+  "generated": "2026-12-29T21:19:30Z",
   "image": "nginx",
   "tags": {
     "pkg-amd64": {
@@ -327,9 +327,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "1.30.9_3,3",
+      "app_version": "1.30.9_4,3",
       "arch": "amd64",
-      "generated": "2026-12-26T09:42:03Z",
+      "generated": "2026-12-29T21:18:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -590,7 +590,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_3,3"
+            "version": "1.30.9_4,3"
           },
           {
             "licenses": [
@@ -618,7 +618,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           }
         ],
         "go": [],
