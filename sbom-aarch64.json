@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T22:10:21Z",
+  "generated": "2026-12-31T09:45:27Z",
   "image": "nginx",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.30.9_1,3",
       "arch": "aarch64",
-      "generated": "2026-12-29T22:08:37Z",
+      "generated": "2026-12-31T09:43:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -246,6 +246,13 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
           },
           {
             "licenses": [
@@ -308,7 +315,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 41,
+        "freebsd": 42,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -316,13 +323,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 41
+        "total": 42
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "1.30.9_2,3",
+      "app_version": "1.30.9_3,3",
       "arch": "aarch64",
-      "generated": "2026-12-29T22:08:42Z",
+      "generated": "2026-12-31T09:43:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -568,6 +575,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -583,7 +597,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_2,3"
+            "version": "1.30.9_3,3"
           },
           {
             "licenses": [
@@ -604,7 +618,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -625,7 +639,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 41,
+        "freebsd": 42,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -633,7 +647,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 41
+        "total": 42
       }
     }
   }
