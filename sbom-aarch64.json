@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T09:45:27Z",
+  "generated": "2026-12-31T18:23:51Z",
   "image": "nginx",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.30.9_1,3",
       "arch": "aarch64",
-      "generated": "2026-12-31T09:43:36Z",
+      "generated": "2026-12-31T18:22:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -329,7 +329,7 @@
     "pkg-latest-aarch64": {
       "app_version": "1.30.9_3,3",
       "arch": "aarch64",
-      "generated": "2026-12-31T09:43:41Z",
+      "generated": "2026-12-31T18:22:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -576,7 +576,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
