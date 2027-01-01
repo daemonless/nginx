@@ -3,7 +3,7 @@ name: nginx
 x-daemonless:
   title: "Nginx"
   icon: ":simple-nginx:"
-  category: "Infrastructure"
+  category: "Networking"
   description: "Nginx web server on base-exec: serves a site, or fronts another container in a stack. Logs go to the container's output."
   license: "BSD-2-Clause"
   repo_url: "https://github.com/daemonless/nginx"
